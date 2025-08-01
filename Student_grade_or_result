@@ -1,0 +1,37 @@
+package else_if;
+
+import java.util.Scanner;
+
+public class Student_class_or_grade_result {
+	public static void main(String[] kk) {
+		Scanner scan = new Scanner(System.in);
+		int Eng, Math, Sci, Soc, Hin, Total, Avg;
+		System.out.println("Enter Eng,Math,Sci,Soc,Hin marks of a Student");
+		Eng = scan.nextInt();
+		Math = scan.nextInt();
+		Sci = scan.nextInt();
+		Soc = scan.nextInt();
+		Hin = scan.nextInt();
+		Total = Eng + Math + Sci + Soc + Hin;
+		System.out.println("Total Marks =" + Total);
+		Avg = Total / 5;
+		System.out.println("Average of Marks =" + Avg);
+		if (Eng < 35) {
+			System.out.println("The student is Fail");
+		} else if (Math < 35) {
+			System.out.println("The student is Fail");
+		} else if (Sci < 35) {
+			System.out.println("The student is Fail");
+		} else if (Soc < 35) {
+			System.out.println("The student is Fail");
+		} else if (Hin < 35) {
+			System.out.println("The student is Fail");
+		} else if (Avg >= 75 && Avg <= 100) {
+			System.out.println("The student Got I class");
+		} else if (Avg >= 60 && Avg <= 75) {
+			System.out.println("The student Got II class");
+		} else {
+			System.out.println("The student Got III class");
+		}
+	}
+}
